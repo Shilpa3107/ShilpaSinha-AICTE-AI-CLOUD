@@ -33,7 +33,7 @@ export function ChatMessages({
         <Button
           variant="outline"
           size="sm"
-          className="mt-4"
+          className="mt-4 bg-background"
           onClick={() => onRelaxationRequest(message.mood!)}
         >
           <Sparkles className="mr-2 h-4 w-4" />
@@ -59,10 +59,10 @@ export function ChatMessages({
           )}
           <div
             className={cn(
-              "max-w-[75%] rounded-xl px-4 py-3 shadow-sm",
+              "max-w-[75%] rounded-xl px-4 py-3 shadow-md",
               message.role === "user"
                 ? "bg-primary text-primary-foreground"
-                : "bg-muted text-muted-foreground"
+                : "bg-card text-card-foreground border"
             )}
           >
             <p className="whitespace-pre-wrap text-sm leading-relaxed">{message.content}</p>
