@@ -28,7 +28,7 @@ export function ChatAvatar({ role, mood }: ChatAvatarProps) {
   if (role === "user") {
     return (
       <Avatar className="w-8 h-8">
-        <AvatarFallback className="bg-primary/20 text-primary">
+        <AvatarFallback className="bg-secondary text-secondary-foreground">
           <User className="w-4 h-4" />
         </AvatarFallback>
       </Avatar>
@@ -37,7 +37,7 @@ export function ChatAvatar({ role, mood }: ChatAvatarProps) {
 
   return (
     <Avatar className="w-8 h-8">
-      <AvatarFallback className="bg-accent text-accent-foreground">
+      <AvatarFallback className="bg-primary text-primary-foreground">
         <MoodIcon mood={mood} />
       </AvatarFallback>
     </Avatar>

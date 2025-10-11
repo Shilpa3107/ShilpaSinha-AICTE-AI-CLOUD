@@ -114,12 +114,12 @@ export function ChatLayout() {
   };
 
   return (
-    <div className="relative flex h-full max-h-[calc(100dvh-4rem)] w-full max-w-2xl flex-col rounded-xl border bg-card shadow-xl">
-      <div className="flex items-center gap-3 p-4 border-b">
-        <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary/20 text-primary">
+    <div className="relative flex h-full max-h-[calc(100dvh-4rem)] w-full max-w-2xl flex-col rounded-xl border bg-background shadow-2xl">
+      <div className="flex items-center gap-3 p-4 border-b bg-muted/50 rounded-t-xl">
+        <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary text-primary-foreground">
           <BrainCircuit size={20} />
         </div>
-        <h1 className="text-xl font-bold font-headline tracking-tight">
+        <h1 className="text-xl font-bold tracking-tight text-foreground">
           Zenith Chat
         </h1>
       </div>
@@ -130,7 +130,7 @@ export function ChatLayout() {
         onRelaxationRequest={openRelaxationDialog}
       />
 
-      <div className="p-4 border-t bg-background/50 rounded-b-xl">
+      <div className="p-4 border-t bg-muted/50 rounded-b-xl">
         <ChatInput form={form} onSubmit={onSubmit} isLoading={isLoading} />
       </div>
 

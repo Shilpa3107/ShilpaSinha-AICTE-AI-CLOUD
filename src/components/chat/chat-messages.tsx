@@ -33,7 +33,7 @@ export function ChatMessages({
         <Button
           variant="outline"
           size="sm"
-          className="mt-4 bg-card hover:bg-card/80"
+          className="mt-4"
           onClick={() => onRelaxationRequest(message.mood!)}
         >
           <Sparkles className="mr-2 h-4 w-4" />
@@ -62,7 +62,7 @@ export function ChatMessages({
               "max-w-[75%] rounded-xl px-4 py-3 shadow-sm",
               message.role === "user"
                 ? "bg-primary text-primary-foreground"
-                : "bg-accent text-accent-foreground"
+                : "bg-muted text-muted-foreground"
             )}
           >
             <p className="whitespace-pre-wrap text-sm leading-relaxed">{message.content}</p>
@@ -76,11 +76,11 @@ export function ChatMessages({
           <ChatAvatar role="assistant" />
           <div
             className={cn(
-              "flex flex-col gap-2 rounded-xl px-4 py-3 shadow-sm bg-accent"
+              "flex flex-col gap-2 rounded-xl px-4 py-3 shadow-sm bg-muted"
             )}
           >
-            <Skeleton className="h-4 w-48 bg-accent-foreground/10" />
-            <Skeleton className="h-4 w-32 bg-accent-foreground/10" />
+            <Skeleton className="h-4 w-48 bg-muted-foreground/20" />
+            <Skeleton className="h-4 w-32 bg-muted-foreground/20" />
           </div>
         </div>
       )}
